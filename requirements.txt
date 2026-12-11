@@ -1,0 +1,3 @@
+pytest
+matplotlib
+# numpy is optional: matplotlib pulls it in, and nothing here imports it directly
